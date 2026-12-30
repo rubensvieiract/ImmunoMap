@@ -57,7 +57,7 @@ patsy==1.0.3
 pillow==13.0.0
 pluggy==1.7.0
 protobuf==7.36.2
-pyarrow==26.0.0
+pyarrow==26.0.1
 pydantic==2.14.2
 pydantic-settings==2.16.2
 pydantic_core==2.50.2
